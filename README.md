@@ -6,6 +6,8 @@
 
 **直接玩（手機、電腦都可以，不用下載）：https://emilyduet.github.io/rapier-container-stack/**
 
+影片：https://youtu.be/u_Q-k6DnN3E
+
 ![大浪打來，整座塔傾斜](media/tilt.jpg)
 
 ## 怎麼玩
